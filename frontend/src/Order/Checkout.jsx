@@ -1,11 +1,12 @@
-import { useState, useEffect } from 'react'
-import { Link, useNavigate, Navigate } from 'react-router-dom'
-import { getCartItems, subscribeToCart, clearCart } from './Cart'
-import { addOrderNotification } from '../data/notifications'
-import { addOrder } from '../data/orders'
-import BankTransferPayment from '../payment/BankTransferPayment'
-import CardPayment from '../payment/CardPayment'
-import CashOnDeliveryPayment from '../payment/CashOnDeliveryPayment'
+import { useState, useEffect } from 'react';
+import { Link, useNavigate, Navigate } from 'react-router-dom';
+import { getCartItems, subscribeToCart, clearCart } from './Cart';
+import { addOrderNotification } from '../data/notifications';
+import { addOrder } from '../data/orders';
+import BankTransferPayment from '../payment/BankTransferPayment';
+import CardPayment from '../payment/CardPayment';
+import CashOnDeliveryPayment from '../payment/CashOnDeliveryPayment';
+import './Checkout.css';
 
 // Generate unique order ID
 const generateOrderId = () => {

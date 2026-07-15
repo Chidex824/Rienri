@@ -1,5 +1,6 @@
-import { useState } from 'react'
-import { Link, Navigate } from 'react-router-dom'
+import { useState } from 'react';
+import { Link, Navigate } from 'react-router-dom';
+import './Order.css';
 
 // Mock auth & cart
 const useAuth = () => ({ isLoggedIn: true, user: { name: 'John Doe' } })

@@ -1,5 +1,6 @@
-import { useState } from 'react'
-import { Link } from 'react-router-dom'
+import { useState } from 'react';
+import { Link } from 'react-router-dom';
+import './DeliveryInfo.css';
 
 const deliveryZones = [
   { zone: 'Lagos Island', time: 'Same Day', fee: 'Free', minOrder: 5000 },
@@ -12,7 +13,10 @@ const deliveryZones = [
 const deliveryPartners = [
   { name: 'GroceryHub Express', logo: '🚚', rating: 4.8 },
   { name: 'FastLogistics', logo: '📦', rating: 4.5 },
-  { name: 'QuickDeliver', logo: '⚡', rating: 4.7 }
+  { name: 'QuickDeliver', logo: '⚡', rating: 4.7 },
+  { name: 'DHL', logo: '⚡', rating: 4.7 },
+  { name: 'Speedaf', logo: '⚡', rating: 4.7 },
+  { name: 'FedEx', logo: '⚡', rating: 4.7 }
 ]
 
 export default function DeliveryInfo() {

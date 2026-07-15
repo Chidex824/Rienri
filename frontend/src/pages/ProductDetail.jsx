@@ -1,7 +1,8 @@
-import { useState, useEffect } from 'react'
-import { Link, useParams, Navigate } from 'react-router-dom'
-import { addToCart } from '../Order/Cart'
-import api from '../api/axios'
+import { useState, useEffect } from 'react';
+import { Link, useParams, Navigate } from 'react-router-dom';
+import { addToCart } from '../Order/Cart';
+import api from '../api/axios';
+import './ProductDetail.css';
 
 const relatedProducts = [
   { id: 2, name: 'Fam Crunchy Choco Cookies', image: '/images/thumb-biscuits.png', price: 800 },

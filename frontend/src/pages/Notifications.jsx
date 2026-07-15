@@ -1,12 +1,13 @@
-import { useState, useEffect } from 'react'
-import { Link, useNavigate } from 'react-router-dom'
+import { useState, useEffect } from 'react';
+import { Link, useNavigate } from 'react-router-dom';
 import { 
   getNotifications, 
   subscribeToNotifications, 
   markAsRead, 
   markAllAsRead,
   clearNotification 
-} from '../data/notifications'
+} from '../data/notifications';
+import './Notifications.css';
 
 const getTimeAgo = (timestamp) => {
   const now = new Date()

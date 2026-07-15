@@ -1,4 +1,5 @@
-import { useState, useEffect } from 'react'
+import { useState, useEffect } from 'react';
+import './BankTransferPayment.css';
 
 export default function BankTransferPayment({ amount, onSuccess, onBack }) {
   const [step, setStep] = useState('details') // details -> upload -> confirmed

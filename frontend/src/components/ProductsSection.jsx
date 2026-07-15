@@ -1,6 +1,6 @@
-import { useEffect, useState } from 'react'
-import api from '../api/axios'
-import ProductCard from './ProductCard'
+import { useEffect, useState } from 'react';
+import api from '../api/axios';
+import ProductCard from './ProductCard';
 
 function ProductsSection() {
   const [products, setProducts] = useState([])
@@ -106,4 +106,4 @@ function ProductsSection() {
   )
 }
 
-export default ProductsSection
+export default ProductsSection;

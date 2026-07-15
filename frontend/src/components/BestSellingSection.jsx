@@ -1,6 +1,6 @@
-import { useEffect, useRef } from 'react'
-import { Link } from 'react-router-dom'
-import ProductCard from './ProductCard'
+import { useEffect, useRef } from 'react';
+import { Link } from 'react-router-dom';
+import ProductCard from './ProductCard';
 
 // Best selling products - name and category only (mapped to ProductsSection)
 const bestSellingProducts = [

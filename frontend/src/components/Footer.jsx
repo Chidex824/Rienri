@@ -1,5 +1,5 @@
-import { Link } from 'react-router-dom'
-import { NewsletterCompact } from './Newsletter'
+import { Link } from 'react-router-dom';
+import { NewsletterCompact } from './Newsletter';
 
 export default function Footer() {
   return (

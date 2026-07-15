@@ -1,4 +1,5 @@
-import { useState } from 'react'
+import { useState } from 'react';
+import './CashOnDeliveryPayment.css';
 
 export default function CashOnDeliveryPayment({ onSuccess, onBack }) {
   const [isProcessing, setIsProcessing] = useState(false)

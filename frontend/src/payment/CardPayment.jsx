@@ -1,5 +1,6 @@
-import { useState } from 'react'
-import { useNavigate } from 'react-router-dom'
+import { useState } from 'react';
+import { useNavigate } from 'react-router-dom';
+import './CardPayment.css';
 
 export default function CardPayment({ onSuccess, onBack }) {
   const navigate = useNavigate()

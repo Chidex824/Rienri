@@ -1,6 +1,7 @@
-import { useState, useEffect } from 'react'
-import { Link } from 'react-router-dom'
-import { subscribeToCart, getCartItems } from '../Order/Cart'
+import { useState, useEffect } from 'react';
+import { Link } from 'react-router-dom';
+import { subscribeToCart, getCartItems } from '../Order/Cart';
+import './Header.css';
 
 export default function Header() {
   const [searchQuery, setSearchQuery] = useState('')
@@ -36,7 +37,7 @@ export default function Header() {
             </div>
           </div>
           
-          <div className="col-auto search-form-header d-none d-lg-block">
+          <div className="search-form-header">
             <form className="d-flex" onSubmit={handleSearch}>
               <input 
                 type="text" 
@@ -55,18 +56,6 @@ export default function Header() {
           </div>
           
           <div className="col-auto d-flex header-actions align-items-center">
-            <Link 
-              to="#" 
-              className="search-toggle d-lg-none d-inline-flex align-items-center justify-content-center rounded-circle bg-light p-2 me-2" 
-              title="Search" 
-              data-bs-toggle="offcanvas" 
-              data-bs-target="#offcanvasSearch" 
-              aria-controls="offcanvasSearch"
-            >
-              <svg width="20" height="20" viewBox="0 0 24 24">
-                <use href="#search"></use>
-              </svg>
-            </Link>
             <Link 
               to="/notifications" 
               className="notification-pill d-none d-lg-inline-flex align-items-center justify-content-center position-relative rounded-circle bg-primary text-white me-2" 

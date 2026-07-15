@@ -1,5 +1,5 @@
-import { useEffect, useRef } from 'react'
-import { Link } from 'react-router-dom'
+import { useEffect, useRef } from 'react';
+import { Link } from 'react-router-dom';
 
 const categories = [
   { id: 1, name: 'Fruits & Veges', image: '/images/icon-vegetables-broccoli.png', link: '/category' },
