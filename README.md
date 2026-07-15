@@ -6,7 +6,6 @@ A full-stack web application built with React, Django, and FastAPI.
 
 - `frontend/` - React application (Vite)
 - `backend-django/` - Django REST API
-- `backend-fastapi/` - FastAPI service
 - `index.html`, `style.css`, etc. - Original static site
 
 ## Getting Started
