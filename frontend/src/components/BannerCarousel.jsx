@@ -1,6 +1,7 @@
 import { useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
 import './BannerCarousel.css';
+import api from '../api/axios';
 
 const banners = [
   {

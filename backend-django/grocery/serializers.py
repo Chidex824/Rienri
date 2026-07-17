@@ -34,7 +34,7 @@ class CategorySerializer(serializers.ModelSerializer):
     """Category model serializer"""
     class Meta:
         model = Category
-        fields = ['id', 'name', 'description', 'icon', 'created_at']
+        fields = ['id', 'name',  'icon', 'created_at']
         read_only_fields = ['id', 'created_at']
 
 

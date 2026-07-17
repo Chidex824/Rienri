@@ -1,0 +1,17 @@
+.search-field {
+    padding: 10px 20px;
+    margin: 10px 20px;
+    border: none;
+    border-radius: 20px;
+    font-size: 20px;
+}
+
+.search-btn {
+    background-color: rgb(25, 185, 84);
+    padding: 15px 20px;
+    margin-left: 10px;
+    border: none;
+    border-radius: 10px;
+    font-size: 10px;
+    color: white;
+}

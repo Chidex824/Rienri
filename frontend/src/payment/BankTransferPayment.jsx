@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react';
+import api from '../api/axios';
 import './BankTransferPayment.css';
 
 export default function BankTransferPayment({ amount, onSuccess, onBack }) {

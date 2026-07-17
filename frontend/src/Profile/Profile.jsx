@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react';
 import { Link, Navigate, useSearchParams } from 'react-router-dom';
 import { getOrders, subscribeToOrders } from '../data/orders';
+import api from '../api/axios';
 import './Profile.css';
 
 // Mock auth state - in real app, this would come from context/provider

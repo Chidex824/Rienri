@@ -1,32 +1,41 @@
-# GroceryHub Frontend
+# GroceryHub
 
-This is the React frontend for GroceryHub, built with Vite.
+A full-stack web application built with React, Django, and FastAPI.
 
-The original static template assets from the root folder have been copied into `public/` so the React app can render the original template structure using the same CSS, JS, and images.
+## Project Structure
+
+- `frontend/` - React application (Vite)
+- `backend-django/` - Django REST API
+- `index.html`, `style.css`, etc. - Original static site
 
 ## Getting Started
 
-1. Install dependencies:
-   ```
-   npm install
-   ```
-
-2. Start the development server:
-   ```
-   npm run dev
-   ```
-
-3. Open [http://localhost:5173](http://localhost:5173) in your browser.
-
-## Build for Production
-
-```
-npm run build
+### Frontend
+```bash
+cd frontend
+npm install
+npm run dev
 ```
 
-## Scripts
+### Django Backend
+```bash
+cd backend-django
+pip install -r requirements.txt
+python manage.py migrate
+python manage.py runserver
+```
 
-- `npm run dev` - Start development server
-- `npm run build` - Build for production
-- `npm run preview` - Preview production build
-- `npm run lint` - Run ESLint
+### FastAPI Backend
+```bash
+cd backend-fastapi
+pip install -r requirements.txt
+uvicorn main:app --reload
+```
+
+## Usage
+
+- Frontend: http://localhost:5173
+- Django: http://localhost:8000
+- FastAPI: http://localhost:8000 (if Django not running, or change port)
+
+Note: Adjust ports if needed to avoid conflicts.

@@ -6,6 +6,7 @@ import { addOrder } from '../data/orders';
 import BankTransferPayment from '../payment/BankTransferPayment';
 import CardPayment from '../payment/CardPayment';
 import CashOnDeliveryPayment from '../payment/CashOnDeliveryPayment';
+import api from '../api/axios';
 import './Checkout.css';
 
 // Generate unique order ID

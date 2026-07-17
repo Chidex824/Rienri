@@ -7,7 +7,6 @@ from django.utils import timezone
 class Category(models.Model):
     """Product categories"""
     name = models.CharField(max_length=100, unique=True)
-    description = models.TextField(null=True, blank=True)
     icon = models.CharField(max_length=50, null=True, blank=True)
     created_at = models.DateTimeField(auto_now_add=True)
 

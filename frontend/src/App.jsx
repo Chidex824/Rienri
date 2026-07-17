@@ -1,31 +1,32 @@
-import { useEffect, useState } from 'react'
-import { BrowserRouter, Routes, Route } from 'react-router-dom'
-import './App.css'
+import { useEffect, useState } from 'react';
+import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import './App.css';
 
 // Components
-import Icons from './components/Icons'
-import Preloader from './components/Preloader'
-import OffcanvasPanels from './components/OffcanvasPanels'
-import Header from './components/Header'
-import BannerCarousel from './components/BannerCarousel'
-import CategoryCarousel from './components/CategoryCarousel'
-import BrandCarousel from './components/BrandCarousel'
-import ProductsSection from './components/ProductsSection'
-import Footer from './components/Footer'
-import BestSellingSection from './components/BestSellingSection'
+import Icons from './components/Icons';
+import Preloader from './components/Preloader';
+import OffcanvasPanels from './components/OffcanvasPanels';
+import Header from './components/Header';
+import BannerCarousel from './components/BannerCarousel';
+import CategoryCarousel from './components/CategoryCarousel';
+import BrandCarousel from './components/BrandCarousel';
+import ProductsSection from './components/ProductsSection';
+import Footer from './components/Footer';
+import BestSellingSection from './components/BestSellingSection';
 
 // Pages
-import Login from './Auth/Login'
-import Signup from './Auth/Signup'
-import Cart from './Order/Cart'
-import Checkout from './Order/Checkout'
-import Notifications from './pages/Notifications'
-import Profile from './Profile/Profile'
-import ProductDetail from './pages/ProductDetail'
-import Order from './Order/Order'
-import TrackOrder from './Order/TrackOrder'
-import DeliveryInfo from './pages/DeliveryInfo'
-import Category from './pages/Category'
+import Login from './Auth/Login';
+import Signup from './Auth/Signup';
+import Cart from './Order/Cart';
+import Checkout from './Order/Checkout';
+import Notifications from './pages/Notifications';
+import Profile from './Profile/Profile';
+import ProductDetail from './pages/ProductDetail';
+import Order from './Order/Order';
+import TrackOrder from './Order/TrackOrder';
+import DeliveryInfo from './pages/DeliveryInfo';
+import Category from './pages/Category';
+import Blog from './pages/Blog';
 
 
 

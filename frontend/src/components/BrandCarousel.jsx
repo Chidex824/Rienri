@@ -1,5 +1,6 @@
 import { useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
+import api from '../api/axios';
 
 const brands = [
   { id: 1, brand: 'Amber Jar', title: 'Honey best nectar you wish to get', image: '/images/product-thumb-11.jpg' },

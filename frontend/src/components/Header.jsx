@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { subscribeToCart, getCartItems } from '../Order/Cart';
+import api from '../api/axios';
 import './Header.css';
 
 export default function Header() {

@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react'
+import api from '../api/axios';
 
 // This component shows a toast notification when a product is added to cart
 export default function AddToCartToast({ product, onClose }) {

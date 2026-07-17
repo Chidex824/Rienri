@@ -23,6 +23,19 @@ class GroceryItemImageAdmin(admin.ModelAdmin):
     search_fields = ['grocery_item__name']
 
 
+@admin.register(HeaderImage)
+class HeaderImageAdmin(admin.ModelAdmin):
+    list_display = ['id', 'is_active', 'created_at']
+    list_filter = ['is_active']
+
+
+@admin.register(Review)
+class ReviewAdmin(admin.ModelAdmin):
+    list_display = ['grocery_item', 'user', 'rating', 'created_at']
+    list_filter = ['rating', 'created_at']
+    search_fields = ['grocery_item__name', 'user__username']
+    readonly_fields = ['created_at']
+
 
 @admin.register(Discount)
 class DiscountAdmin(admin.ModelAdmin):
@@ -31,6 +44,63 @@ class DiscountAdmin(admin.ModelAdmin):
     search_fields = ['grocery_item__name']
 
 
+# ======================== User Profile Admin ========================
+
+@admin.register(Profile)
+class ProfileAdmin(admin.ModelAdmin):
+    list_display = ['user', 'phone', 'gender', 'created_at']
+    list_filter = ['gender', 'created_at']
+    search_fields = ['user__username', 'phone']
+    readonly_fields = ['created_at', 'updated_at']
+
+
+@admin.register(Address)
+class AddressAdmin(admin.ModelAdmin):
+    list_display = ['user', 'address_type', 'city', 'is_default', 'created_at']
+    list_filter = ['address_type', 'is_default', 'created_at']
+    search_fields = ['user__username', 'city', 'street_address']
+
+
+@admin.register(Notification)
+class NotificationAdmin(admin.ModelAdmin):
+    list_display = ['user', 'notification_type', 'title', 'is_read', 'created_at']
+    list_filter = ['notification_type', 'is_read', 'created_at']
+    search_fields = ['user__username', 'title', 'message']
+    readonly_fields = ['created_at']
+
+
+# ======================== Cart Admin ========================
+
+@admin.register(Cart)
+class CartAdmin(admin.ModelAdmin):
+    list_display = ['user', 'created_at', 'updated_at']
+    search_fields = ['user__username']
+    readonly_fields = ['created_at', 'updated_at']
+
+
+@admin.register(CartItem)
+class CartItemAdmin(admin.ModelAdmin):
+    list_display = ['id', 'cart', 'product', 'quantity', 'added_at']
+    list_filter = ['added_at']
+    search_fields = ['cart__user__username', 'product__name']
+    readonly_fields = ['added_at']
+
+
+# ======================== Order Admin ========================
+
+@admin.register(Order)
+class OrderAdmin(admin.ModelAdmin):
+    list_display = ['order_id', 'user', 'order_status', 'payment_status', 'total', 'created_at']
+    list_filter = ['order_status', 'payment_status', 'created_at']
+    search_fields = ['order_id', 'user__username']
+    readonly_fields = ['order_id', 'created_at', 'updated_at']
+
+
+@admin.register(OrderItem)
+class OrderItemAdmin(admin.ModelAdmin):
+    list_display = ['order', 'product', 'quantity', 'price']
+    list_filter = ['order__created_at']
+    search_fields = ['order__order_id', 'product__name']
 
 
 # ======================== Payment Admin ========================
@@ -41,5 +111,10 @@ class PaymentMethodAdmin(admin.ModelAdmin):
     list_filter = ['is_active']
 
 
-
+@admin.register(Payment)
+class PaymentAdmin(admin.ModelAdmin):
+    list_display = ['order', 'payment_method', 'amount', 'status', 'reference_code', 'created_at']
+    list_filter = ['status', 'payment_method', 'created_at']
+    search_fields = ['order__order_id', 'reference_code', 'transaction_id']
+    readonly_fields = ['created_at', 'updated_at']
 

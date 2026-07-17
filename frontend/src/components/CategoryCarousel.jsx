@@ -1,5 +1,6 @@
 import { useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
+import api from '../api/axios';
 
 const categories = [
   { id: 1, name: 'Fruits & Veges', image: '/images/icon-vegetables-broccoli.png', link: '/category' },

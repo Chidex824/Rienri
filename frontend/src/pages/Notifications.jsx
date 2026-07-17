@@ -8,6 +8,7 @@ import {
   clearNotification 
 } from '../data/notifications';
 import './Notifications.css';
+import api from '../api/axios';
 
 const getTimeAgo = (timestamp) => {
   const now = new Date()

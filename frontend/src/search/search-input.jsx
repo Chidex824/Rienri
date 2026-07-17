@@ -1,4 +1,6 @@
 import React, { useState } from 'react';
+import { handlesearch } from '../components/Header';
+import api from '../api/axios';
 import './search-input.css';
 
 export default function SearchInput({ onSearch }) {
@@ -19,7 +21,7 @@ export default function SearchInput({ onSearch }) {
         <form className="search-input" onSubmit={handleSubmit}>
             <input
                 type="text"
-                placeholder="Search groceries..."
+                placeholder="Search for products..."
                 value={query}
                 onChange={handleChange}
                 className="search-field"

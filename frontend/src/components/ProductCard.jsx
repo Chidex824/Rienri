@@ -1,6 +1,8 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
+import api from '../api/axios';
 import { addToCart } from '../Order/Cart';
+
 
 export default function ProductCard({ product, productNumber }) {
   const [quantity, setQuantity] = useState(1)

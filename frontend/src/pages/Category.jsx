@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import ProductCard from '../components/ProductCard';
 import './Category.css';
+import api from '../api/axios';
 
 const categories = [
   { 
