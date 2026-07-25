@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react'
 import api from '../api/axios';
+import './AddToCart.css'
 
 // This component shows a toast notification when a product is added to cart
 export default function AddToCartToast({ product, onClose }) {
@@ -43,7 +44,7 @@ export default function AddToCartToast({ product, onClose }) {
           <div>
             <p className="mb-0 fw-semibold">{product.name}</p>
             <p className="mb-0 small text-muted">
-              ₦{product.price.toLocaleString()} × {product.quantity || 1}
+              ₦{(product.price ?? 0).toLocaleString()} × {product.quantity || 1}
             </p>
           </div>
         </div>

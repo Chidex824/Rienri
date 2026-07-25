@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { NewsletterCompact } from './Newsletter';
 import api from '../api/axios';
+import './Footer.css'
 
 export default function Footer() {
   return (

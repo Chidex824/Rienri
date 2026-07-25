@@ -1,6 +1,8 @@
 import { useEffect, useState } from 'react';
 import api from '../api/axios';
 import ProductCard from './ProductCard';
+import ProductDetail from '../pages/ProductDetail';
+import './ProductsSection.css'
 
 function ProductsSection() {
   const [products, setProducts] = useState([])
@@ -18,7 +20,7 @@ function ProductsSection() {
         const mappedProducts = response.data.map((item) => ({
           id: item.id,
           name: item.name,
-          image: '/images/thumb-bananas.png',
+          image: '/',
           units: `${item.quantity} Units`,
           rating: 4.5,
           price: item.price,
@@ -73,7 +75,7 @@ function ProductsSection() {
                       All
                     </button>
                     <button 
-                      className={`nav-link text-uppercase fs-6 ${activeTab === 'fruits' ? 'active' : ''}`}
+                      className={`nav-link text-uppercase fs-6 ${activeTab === 'fruits' ? 'active' : 'vegetables'}`}
                       onClick={() => handleTabClick('fruits')}
                     >
                       Fruits & Veges
@@ -91,7 +93,7 @@ function ProductsSection() {
                 <div className={`tab-pane fade show ${activeTab === 'all' ? 'active' : ''}`}>
                   {renderProductGrid()}
                 </div>
-                <div className={`tab-pane fade show ${activeTab === 'fruits' ? 'active' : ''}`}>
+                <div className={`tab-pane fade show ${activeTab === 'fruits' ? 'active' : 'vegetables'}`}>
                   {renderProductGrid()}
                 </div>
                 <div className={`tab-pane fade show ${activeTab === 'juices' ? 'active' : ''}`}>

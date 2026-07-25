@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import './Newsletter.css'
 
 export default function Newsletter() {
   const [email, setEmail] = useState('')

@@ -48,7 +48,7 @@ export default function Header() {
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
               />
-              <button className="btn btn-primary btn-sm rounded-end" type="submit" aria-label="Search">
+              <button className="btn btn-primary btn-sm rounded-end" type="submit" aria-label="Search" onClick={() => handleSearch(searchQuery)}>
                 <svg width="16" height="16" viewBox="0 0 24 24">
                   <use href="#search"></use>
                 </svg>
@@ -57,6 +57,9 @@ export default function Header() {
           </div>
           
           <div className="col-auto d-flex header-actions align-items-center">
+            <Link to="/sell" className="btn btn-outline-success btn-sm me-2 d-none d-lg-inline-flex align-items-center" title="Sell With Us">
+              Sell With Us
+            </Link>
             <Link 
               to="/notifications" 
               className="notification-pill d-none d-lg-inline-flex align-items-center justify-content-center position-relative rounded-circle bg-primary text-white me-2" 
@@ -105,14 +108,6 @@ export default function Header() {
               <div className="offcanvas offcanvas-end" tabIndex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
                 <div className="offcanvas-header justify-content-center">
                   <button type="button" className="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
-                </div>
-                <div className="offcanvas-body">
-                  <select className="filter-categories border-0 mb-0 me-5">
-                    <option>Shop by Departments</option>
-                    <option>Groceries</option>
-                    <option>Drinks</option>
-                    <option>Chocolates</option>
-                  </select>
                 </div>
               </div>
             </nav>

@@ -1,0 +1,5 @@
+/* Order page styles */
+.order-page .step { padding: 0.5rem }
+.order-page .step-circle { width: 36px; height: 36px; display:inline-flex; align-items:center; justify-content:center; border-radius:50%; background:var(--border) }
+/* Order folder styles */
+.order-page .order-progress { margin-bottom: 1rem }

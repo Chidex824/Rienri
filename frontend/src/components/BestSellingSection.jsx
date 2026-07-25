@@ -2,6 +2,7 @@ import { useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
 import ProductCard from './ProductCard';
 import api from '../api/axios';
+import './BestSellingSection.css'
 
 // Best selling products - name and category only (mapped to ProductsSection)
 const bestSellingProducts = [

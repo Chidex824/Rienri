@@ -1,0 +1,24 @@
+/* Seller page component styles */
+.seller-page .card {
+  background: var(--bg);
+}
+
+.seller-page h3 {
+  margin: 0;
+  color: var(--text-h);
+}
+
+.seller-page .form-label {
+  font-weight: 600;
+  color: var(--text);
+}
+
+.seller-page .alert {
+  margin-top: 12px;
+}
+
+@media (max-width: 768px) {
+  .seller-page .card {
+    padding: 1rem;
+  }
+}

@@ -1,6 +1,7 @@
 import { useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
 import api from '../api/axios';
+import './CategoryCarousel.css'
 
 const categories = [
   { id: 1, name: 'Fruits & Veges', image: '/images/icon-vegetables-broccoli.png', link: '/category' },

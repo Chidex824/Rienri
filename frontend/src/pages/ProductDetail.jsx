@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react';
 import { Link, useParams, Navigate } from 'react-router-dom';
 import { addToCart } from '../Order/Cart';
+import ProductCard from '../components/ProductCard';
 import api from '../api/axios';
 import './ProductDetail.css';
 

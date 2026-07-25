@@ -2,6 +2,8 @@ import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import api from '../api/axios';
 import { addToCart } from '../Order/Cart';
+import './ProductCard.css'
+import ProductDetail from '../pages/ProductDetail';
 
 
 export default function ProductCard({ product, productNumber }) {
@@ -52,10 +54,12 @@ export default function ProductCard({ product, productNumber }) {
     return `₦${Number(price).toFixed(2)}`
   }
 
+  if (!product) return null
+
   return (
     <div className="col">
       <div className="product-item">
-        {product.discount && (
+        {product?.discount && (
           <span className="badge bg-success position-absolute m-3">{product.discount}</span>
         )}
         <button 
@@ -74,6 +78,7 @@ export default function ProductCard({ product, productNumber }) {
           {productNumber && (
             <span className="product-number position-absolute top-0 start-0 bg-primary text-white rounded-circle d-flex align-items-center justify-content-center" style={{ width: '28px', height: '28px', fontSize: '12px', fontWeight: 'bold' }}>
               {productNumber}
+              {ProductDetail}
             </span>
           )}
         </figure>
@@ -97,17 +102,17 @@ export default function ProductCard({ product, productNumber }) {
                 <svg 
                   width="18" 
                   height="18" 
-                  className={star <= (userRating || product.rating) ? 'text-warning' : 'text-muted'}
+                  className={star <= (userRating || product?.rating) ? 'text-warning' : 'text-muted'}
                 >
-                  <use href={star <= (userRating || product.rating) ? '#star-solid' : '#star'}></use>
+                  <use href={star <= (userRating || product?.rating) ? '#star-solid' : '#star'}></use>
                 </svg>
               </button>
             ))}
           </span>
-          <span className="ms-1 text-muted">({product.rating})</span>
+          <span className="ms-1 text-muted">({product?.rating ?? 0})</span>
         </span>
         
-        <span className="price">{formatPrice(product.price)}</span>
+        <span className="price">{formatPrice(product?.price ?? 0)}</span>
         <div className="d-flex align-items-center justify-content-between">
           <div className="input-group product-qty">
             <span className="input-group-btn">

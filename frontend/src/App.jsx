@@ -11,6 +11,7 @@ import BannerCarousel from './components/BannerCarousel';
 import CategoryCarousel from './components/CategoryCarousel';
 import BrandCarousel from './components/BrandCarousel';
 import ProductsSection from './components/ProductsSection';
+import ProductCard from './components/ProductCard';
 import Footer from './components/Footer';
 import BestSellingSection from './components/BestSellingSection';
 
@@ -27,6 +28,7 @@ import TrackOrder from './Order/TrackOrder';
 import DeliveryInfo from './pages/DeliveryInfo';
 import Category from './pages/Category';
 import Blog from './pages/Blog';
+import Seller from './pages/Seller';
 
 
 
@@ -76,6 +78,7 @@ function App() {
             {scriptsLoaded && <BrandCarousel />}
             {scriptsLoaded && <BestSellingSection />}
             <ProductsSection />
+            <ProductCard />
           </>
         } />
         <Route path="/login" element={<Login />} />
@@ -89,6 +92,7 @@ function App() {
         <Route path="/track-order" element={<TrackOrder />} />
         <Route path="/delivery-info" element={<DeliveryInfo />} />
         <Route path="/category" element={<Category />} />
+        <Route path="/sell" element={<Seller />} />
       </Routes>
       <Footer />
     </BrowserRouter>

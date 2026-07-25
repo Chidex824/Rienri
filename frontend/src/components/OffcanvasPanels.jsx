@@ -1,3 +1,5 @@
+import './OffcanvasPanels.css'
+
 export default function OffcanvasPanels() {
   return (
     <>
@@ -100,7 +102,7 @@ export default function OffcanvasPanels() {
                 placeholder="What are you looking for?" 
                 aria-label="What are you looking for?"
               />
-              <button className="btn btn-dark rounded-end rounded-0" type="submit">Search</button>
+              <button className="btn btn-dark rounded-end rounded-0" type="submit" onClick={() => handleTabClick(Search)}>Search</button>
             </form>
           </div>
         </div>

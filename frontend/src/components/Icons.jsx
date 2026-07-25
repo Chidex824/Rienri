@@ -1,3 +1,5 @@
+import './Icons.css'
+
 export default function Icons() {
   return (
     <svg xmlns="http://www.w3.org/2000/svg" style={{ display: 'none' }}>

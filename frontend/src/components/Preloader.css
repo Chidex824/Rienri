@@ -1,0 +1,4 @@
+/* Preloader styles */
+.preloader-wrapper { display: none }
+.preloader { width: 48px; height: 48px; border-radius: 50%; background: var(--accent); animation: spin 1s linear infinite }
+@keyframes spin { to { transform: rotate(360deg) } }
