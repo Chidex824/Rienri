@@ -12,7 +12,7 @@ const deliveryZones = [
 ]
 
 const deliveryPartners = [
-  { name: 'GroceryHub Express', logo: '🚚', rating: 4.8 },
+  { name: 'Rienri Express', logo: '🚚', rating: 4.8 },
   { name: 'FastLogistics', logo: '📦', rating: 4.5 },
   { name: 'QuickDeliver', logo: '⚡', rating: 4.7 },
   { name: 'DHL', logo: '⚡', rating: 4.7 },

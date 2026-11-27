@@ -103,7 +103,7 @@ export default function Seller() {
                 <Link to="/" className="btn btn-link">Back to Home</Link>
               </div>
 
-              <p className="text-muted">Sell your products on GroceryHub. We currently accept the following product types: {ALLOWED_CATEGORIES.join(', ')}.</p>
+              <p className="text-muted">Sell your products on Rienri. We currently accept the following product types: {ALLOWED_CATEGORIES.join(', ')}.</p>
 
               {error && <div className="alert alert-danger">{error}</div>}
               {success && <div className="alert alert-success">{success}</div>}

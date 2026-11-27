@@ -11,7 +11,7 @@ export default function BankTransferPayment({ amount, onSuccess, onBack }) {
   // Mock bank details
   const bankDetails = {
     bankName: 'Guaranty Trust Bank (GTBank)',
-    accountName: 'GroceryHub Online Store',
+    accountName: 'Rienri Online Store',
     accountNumber: '0123456789',
     amount: amount || 0
   }

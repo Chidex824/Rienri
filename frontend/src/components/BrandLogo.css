@@ -1,0 +1,23 @@
+.brand-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  color: #f27a1a;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.brand-logo-mark {
+  width: 2.25rem;
+  height: 2.25rem;
+  flex: 0 0 auto;
+}
+
+.brand-logo-name {
+  color: #27221e;
+  font-family: var(--heading);
+  font-size: 1.65rem;
+  font-weight: 800;
+  letter-spacing: -0.06em;
+  line-height: 1;
+}

@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { subscribeToCart, getCartItems } from '../Order/Cart';
 import api from '../api/axios';
+import BrandLogo from './BrandLogo';
 import './Header.css';
 
 export default function Header() {
@@ -33,7 +34,7 @@ export default function Header() {
           <div className="col-auto">
             <div className="main-logo">
               <Link to="/">
-                <img src="/images/logo.png" alt="logo" className="img-fluid" />
+                <BrandLogo />
               </Link>
             </div>
           </div>

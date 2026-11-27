@@ -322,12 +322,12 @@ export default function Profile() {
                     <div className="accordion-item border-0 mb-3 rounded-3 shadow-sm">
                       <h2 className="accordion-header">
                         <button className="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">
-                          How do I become a seller on GroceryHub?
+                          How do I become a seller on Rienri?
                         </button>
                       </h2>
                       <div id="faq5" className="accordion-collapse collapse" data-bs-parent="#faqAccordion">
                         <div className="accordion-body text-muted">
-                          To become a seller, click on "Sell on GroceryHub" at the bottom of the page or contact 
+                          To become a seller, click on "Sell With Us" at the top of the page or contact
                           our partner team at sellers@groceryhub.com. We'll guide you through the registration process.
                         </div>
                       </div>

@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
+import BrandLogo from '../components/BrandLogo';
 import './Signup.css';
 
 export default function Signup() {
@@ -35,10 +36,10 @@ export default function Signup() {
             <div className="auth-card card border-0 shadow-lg rounded-4 p-4">
               <div className="text-center mb-4">
                 <Link to="/">
-                  <img src="/images/logo.png" alt="GroceryHub" className="img-fluid mb-3" style={{ maxWidth: '150px' }} />
+                  <BrandLogo className="mb-3" />
                 </Link>
                 <h2 className="h4 fw-bold">Create Account</h2>
-                <p className="text-muted">Join GroceryHub today</p>
+                <p className="text-muted">Join Rienri today</p>
               </div>
 
               <form onSubmit={handleSubmit}>

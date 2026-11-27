@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
+import BrandLogo from '../components/BrandLogo';
 import './Login.css';
 
 export default function Login() {
@@ -21,7 +22,7 @@ export default function Login() {
             <div className="auth-card card border-0 shadow-lg rounded-4 p-4">
               <div className="text-center mb-4">
                 <Link to="/">
-                  <img src="/images/logo.png" alt="GroceryHub" className="img-fluid mb-3" style={{ maxWidth: '150px' }} />
+                  <BrandLogo className="mb-3" />
                 </Link>
                 <h2 className="h4 fw-bold">Welcome Back</h2>
                 <p className="text-muted">Sign in to your account</p>

@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { NewsletterCompact } from './Newsletter';
 import api from '../api/axios';
+import BrandLogo from './BrandLogo';
 import './Footer.css'
 
 export default function Footer() {
@@ -10,7 +11,7 @@ export default function Footer() {
         <div className="row">
           <div className="col-lg-3 col-md-6 col-sm-6">
             <div className="footer-menu">
-              <img src="/images/logo.png" alt="logo" />
+              <BrandLogo />
               <div className="social-links mt-5">
                 <ul className="d-flex list-unstyled gap-2">
                   <li>
