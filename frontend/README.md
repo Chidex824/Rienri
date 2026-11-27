@@ -1,4 +1,4 @@
-# GroceryHub
+# Rienri
 
 A full-stack web application built with React, Django, and FastAPI.
 
