@@ -25,17 +25,9 @@ python manage.py migrate
 python manage.py runserver
 ```
 
-### FastAPI Backend
-```bash
-cd backend-fastapi
-pip install -r requirements.txt
-uvicorn main:app --reload
-```
-
 ## Usage
 
 - Frontend: http://localhost:5173
 - Django: http://localhost:8000
-- FastAPI: http://localhost:8000 (if Django not running, or change port)
 
 Note: Adjust ports if needed to avoid conflicts.
